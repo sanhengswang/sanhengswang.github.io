@@ -10,6 +10,7 @@ Root hub for the public environmental-design portfolio and free browser-local me
 ## Free tools
 
 - AI效果图排错器: https://sanhengswang.github.io/design-hotspot/ai-render-fixer/
+- ComfyUI色块控制图效果图工作流: https://sanhengswang.github.io/design-hotspot/comfyui-water-workflow/
 - SU白模控制图指南: https://sanhengswang.github.io/design-hotspot/control-image-guide/
 - 图纸排版六项自检: https://sanhengswang.github.io/design-hotspot/drawing-layout-checklist/
 

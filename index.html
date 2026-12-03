@@ -21,7 +21,8 @@
     {"@type":"SoftwareApplication","name":"AI效果图排错器","url":"https://sanhengswang.github.io/design-hotspot/ai-render-fixer/","applicationCategory":"DesignApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"}},
     {"@type":"Article","name":"SU白模控制图指南","url":"https://sanhengswang.github.io/design-hotspot/control-image-guide/"},
     {"@type":"Article","name":"图纸排版六项自检","url":"https://sanhengswang.github.io/design-hotspot/drawing-layout-checklist/"},
-    {"@type":"Article","name":"景观环艺AI效果图提示词示例","url":"https://sanhengswang.github.io/design-hotspot/prompt-examples/"}
+    {"@type":"Article","name":"景观环艺AI效果图提示词示例","url":"https://sanhengswang.github.io/design-hotspot/prompt-examples/"},
+    {"@type":"TechArticle","name":"ComfyUI色块控制图效果图工作流","url":"https://sanhengswang.github.io/design-hotspot/comfyui-water-workflow/"}
   ]
 }
 </script>
@@ -119,6 +120,12 @@ footer b{color:var(--fg)}
       <p>三组原创控制图提示词示例，写明适用场景、常见翻车和下一轮修复约束。</p>
       <div class="go">查看示例 →</div>
     </a>
+    <a class="card small" href="/design-hotspot/comfyui-water-workflow/">
+      <span class="tag">ComfyUI工作流</span>
+      <h3>色块控制图效果图工作流</h3>
+      <p>免费下载已实测的 SDXL img2img + Canny ControlNet 工作流，含输入图、UI JSON 和嵌入工作流 PNG。</p>
+      <div class="go">下载工作流 →</div>
+    </a>
   </div>
   <p class="note">这些工具都在浏览器本地运行，不需要上传模型或图纸；免费工具会少量链接到低价方法资料，但不影响正常使用。</p>
 </div></section>
@@ -147,6 +154,8 @@ document.addEventListener('click',function(ev){
  else if(h.indexOf('zhuankuai.com')!==-1)key='click-zk-other';
  else if(h.indexOf('/design-hotspot/ai-render-fixer')!==-1)key='click-tool-fixer';
  else if(h.indexOf('/design-hotspot/control-image-guide')!==-1)key='click-tool-control-guide';
+ else if(h.indexOf('/design-hotspot/prompt-examples')!==-1)key='click-tool-prompt-examples';
+ else if(h.indexOf('/design-hotspot/comfyui-water-workflow')!==-1)key='click-tool-workflow';
  else if(h.indexOf('/design-hotspot/drawing-layout-checklist')!==-1)key='click-tool-layout-checklist';
  else if(h.indexOf('/wanggongzi/')!==-1)key='click-portfolio';
  if(!key)return;
