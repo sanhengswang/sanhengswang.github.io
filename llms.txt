@@ -1,0 +1,16 @@
+# 王涛 · 环境设计作品与方法工具
+
+Root hub for the public environmental-design portfolio and free browser-local method tools.
+
+## Portfolio
+
+- 岩头村传统公共空间更新设计: https://sanhengswang.github.io/wanggongzi/
+- 三维互动演示: https://sanhengswang.github.io/wanggongzi/village/
+
+## Free tools
+
+- AI效果图排错器: https://sanhengswang.github.io/design-hotspot/ai-render-fixer/
+- SU白模控制图指南: https://sanhengswang.github.io/design-hotspot/control-image-guide/
+- 图纸排版六项自检: https://sanhengswang.github.io/design-hotspot/drawing-layout-checklist/
+
+The tools are free, browser-local, and aimed at landscape / environmental / architectural rendering and drawing-layout workflows.
